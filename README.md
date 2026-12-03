@@ -5,7 +5,6 @@ I’m a visualization engineer with a strong background in applied mathematics a
 
 ° Mechanical engineer graduated from UFPR.
 
-° Starting a PhD, whose supervisory team is made up of researchers from Cerema, the Univ de la Rochelle (LaSIE) and INSA Lyon/ Université Claude Bernard Lyon1 (CETHIL).
 
 
 _________________________________________________________________________________________________________________________________________________________________________________________
