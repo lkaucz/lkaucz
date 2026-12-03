@@ -18,7 +18,7 @@ ________________________________________________________________________________
 
  🧠 Languages & Tools
 
-[Adobe](https://[img.shields.io/badge/-css-f12c1f?style=flat&logo=css&logoColor=white](https://img.shields.io/badge/-adobe-f12c1f?style=flat&logo=adobe&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![VBA](https://img.shields.io/badge/-VBA-867db1?style=flat&logo=visualbasic&logoColor=white) ![UiPath](https://img.shields.io/badge/-UiPath-f68b1f?style=flat&logo=uipath&logoColor=white) ![CSS](https://img.shields.io/badge/-css-f12c1f?style=flat&logo=css&logoColor=white) !
+! [Adobe](https://[img.shields.io/badge/-css-f12c1f?style=flat&logo=css&logoColor=white](https://img.shields.io/badge/-adobe-f12c1f?style=flat&logo=adobe&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![VBA](https://img.shields.io/badge/-VBA-867db1?style=flat&logo=visualbasic&logoColor=white) ![UiPath](https://img.shields.io/badge/-UiPath-f68b1f?style=flat&logo=uipath&logoColor=white) ![CSS](https://img.shields.io/badge/-css-f12c1f?style=flat&logo=css&logoColor=white) !
 
 
  💻 Data & Visualization
