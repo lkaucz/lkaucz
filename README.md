@@ -1,9 +1,10 @@
 ## Hi, I'm Léo!
 
 
-I’m a visualization engineer with a strong background in applied mathematics and mechanical engineering, currently focused on media development, process optimization, and data automation. I have experience developing dashboards, predictive models, and end-to-end data solutions that support decision-making across logistics, finance, and manufacturing. With a passion for combining data analytics with UX to create clear, actionable insights. I believe in using technology to simplify complexity and make data truly useful.
+I’m a visualization engineer with a strong background in applied mathematics and product design, currently focused on product development/ui&ux , process optimization, and data visualizattion. I have experience developing dashboards, predictive models, and end-to-end data solutions that support decision-making across logistics, finance, and manufacturing. With a passion for combining data analytics with UX to create clear, actionable insights. I believe in using technology to simplify complexity and make data truly useful.
 
 ° Mechanical engineer graduated from UFPR.
+° Creative profile and an easy going person to work with
 
 
 
@@ -13,7 +14,7 @@ ________________________________________________________________________________
 
  🎓 Certifications :
 
-[Data Engineering - Zoomcamp] [Data Engineering - GCP Specialization] [Machine Learning - UFPR] [Data Science Introduction - MIT] [Power BI avançado - Udemy] [Power Bi Specialist - Lean Solutions] [Python for ML - Udemy]
+[Data Engineering - Zoomcamp] [Data Engineering - GCP Specialization] [Machine Learning - UFPR] [Data Science Introduction - MIT] [Power BI avançado - Udemy] [Power Bi Specialist - Lean Solutions] [Python for ML - Udemy] [Adobe creative cloud] and son on
 
  🧠 Languages & Tools
 
