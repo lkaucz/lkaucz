@@ -19,7 +19,7 @@ believe in using technology to simplify complexity and make data truly useful.
 | [Rotating machine state classifier](https://github.com/lkaucz/Rotating-Machine-State-Classifier-Feature-Extraction-ML-Analysis) | Vibration feature extraction and ML classification of normal / unbalance / misalignment states | Python, scikit-learn, Keras |
 | [Forró da Garoa — site](https://github.com/lkaucz/forrodagaroa) | Website of a forró band in Nantes, with interactive instruments and musician videos | HTML, CSS, JavaScript |
 | [Forró da Garoa — Desvia!](https://github.com/lkaucz/forrodagaroa_game) | Pixel-art browser mini-game with special powers and an online leaderboard | JavaScript, Python, Supabase |
-| [Mechatronics projects](https://github.com/lkaucz/Mecatronics---Projects) | PID-controlled heating chamber with an AC dimmer, DHT11 sensor and I2C LCD | Arduino, C++ |
+| [Mechatronics projects](https://github.com/lkaucz/Mecatronics---Projects) | Temperature control of a lamp-heated oven: PID, AC dimmer, DHT11 sensor and I2C LCD | Arduino, C++ |
 | [VBA codes](https://github.com/lkaucz/VBA-Codes) | Excel macros for data processing and SAP GUI automation | VBA |
 
 ---
